@@ -146,14 +146,15 @@ These observations describe the simulated dataset and should not be interpreted 
 
 ## 9. Project Structure
 ```
-Microbiome_Data_Visualization- Power_BI/
+Microbiome-Data-Visualization-Power-BI/
 │
-├──  Microbiome_Sample_Dataset.xlsx
+├── Dashboard_Image.png
 │
-├── Microbiome_Data_Visualization.pbix
+├── Microbiome_Data_Visualization_Dashboard.pbix
 │
-├── Dashboard_Screenshot.png
+├── Microbiome_Sample_Dataset.xlsx
 │
+└── README.md
 ```
 
 ## 10. Learning Outcomes
